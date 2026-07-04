@@ -1,4 +1,4 @@
-# openclaw-governed
+# Galileo Governed Openclaw
 
 Run **OpenClaw** (an autonomous AI agent) with a safety governor in front of it,
 and see everything it does in two places at once.
